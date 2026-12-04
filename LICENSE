@@ -1,0 +1,20 @@
+Codependent for LUNA
+Copyright (c) 2026 James Richmond (EventField Audio). All rights reserved.
+
+You may download Codependent for LUNA and use it, free of charge, in your own work, including
+music you release or sell.
+
+The source code is published here so that it can be read. It is not open source: you may not
+copy, modify, adapt, redistribute, sell or publish the software or its source code, or any part
+of them, without written permission from James Richmond.
+
+Codependent for LUNA is provided "as is" and "as available", without warranties of any kind,
+express or implied, including merchantability, fitness for a particular purpose and
+non-infringement. To the fullest extent permitted by law, EventField Audio and James Richmond
+are not liable for any loss arising from its use or inability to use it. These terms do not exclude rights
+that cannot legally be excluded.
+
+Third-party parts keep their own licences:
+- vendor/luna.global.js: the LUNA Builder SDK from Universal Audio, Apache License 2.0
+  (vendor/LICENSE and vendor/NOTICE).
+- assets/fonts: Space Grotesk and IBM Plex Mono, SIL Open Font License 1.1.

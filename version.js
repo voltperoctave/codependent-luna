@@ -1,0 +1,1 @@
+globalThis.CODEPENDENT = { version: '0.1.0', stage: 'beta' };

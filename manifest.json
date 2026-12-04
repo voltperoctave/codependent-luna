@@ -1,0 +1,21 @@
+{
+  "package_name": "Codependent",
+  "id": "com.eventfieldaudio.codependent.luna",
+  "title": "Codependent",
+  "version": "0.1.0",
+  "manufacturer": "EventField Audio",
+  "description": "Beta. Link LUNA's controls like a Transformer in Logic's environment: move one fader and others follow it or move the opposite way, each within its own range and along its own curve. Faders, pans, mutes, sends and plugin parameters; one source can drive many targets.",
+  "categories": ["Control", "Mixing & Mastering"],
+  "sdk_version": "3.1.2",
+  "min_luna_version": "3.1.1",
+  "engines": ["luna"],
+  "html": "index.html",
+  "icon": "assets/CodependentIcon.png",
+  "target": "window",
+  "floating": true,
+  "show_with_session": true,
+  "unload_on_close": false,
+  "run_hidden": true,
+  "width": 860,
+  "height": 680
+}
