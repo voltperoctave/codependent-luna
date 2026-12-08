@@ -144,7 +144,7 @@
     #no-link { color: var(--rack-muted); margin: auto; text-align: center; max-width: 360px; }
     #no-link b { color: var(--rack-ink); }
     #strips { flex: 1; display: flex; gap: 6px; overflow-x: auto; overflow-y: hidden; min-height: 0; padding-bottom: 2px; }
-    .strip { flex: 0 0 128px; display: flex; flex-direction: column; gap: 5px; padding: 0 7px 7px; border-radius: 6px; background: var(--strip); color: var(--ink);
+    .strip { flex: 0 0 128px; min-width: 0; display: flex; flex-direction: column; gap: 5px; padding: 0 7px 7px; border-radius: 6px; background: var(--strip); color: var(--ink);
       border: 1px solid var(--strip-edge); box-shadow: inset 0 1px 0 rgba(255,255,255,.12), inset 0 -1px 0 rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.35); min-height: 0; }
     .strip.source { flex-basis: 136px; box-shadow: inset 0 3px 0 var(--src), inset 0 1px 0 rgba(255,255,255,.12), 0 2px 6px rgba(0,0,0,.35); }
     .strip.target { box-shadow: inset 0 3px 0 var(--tgt), inset 0 1px 0 rgba(255,255,255,.12), 0 2px 6px rgba(0,0,0,.35); }
@@ -193,8 +193,8 @@
     .scribble { display: block; width: 100%; border: 0; cursor: pointer; line-height: 1.2; text-align: center; padding: 3px 4px; border-radius: 3px; background: var(--scribble); color: var(--scribble-ink); font: 600 12px var(--scribble-font);
       box-shadow: 0 1px 2px rgba(0,0,0,.4); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .scribble:hover { filter: brightness(1.04); outline: 1px solid var(--tgt); }
-    .scribble span { display: block; overflow: hidden; text-overflow: ellipsis; }
-    .scribble small { display: block; font-weight: 400; font-size: 10px; opacity: .8; overflow: hidden; text-overflow: ellipsis; }
+    .scribble span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .scribble small { display: block; white-space: nowrap; font-weight: 400; font-size: 10px; opacity: .8; overflow: hidden; text-overflow: ellipsis; }
     .strip.add { justify-content: center; align-items: center; background: transparent; border: 1px dashed var(--rack-edge); box-shadow: none; color: var(--rack-muted); cursor: pointer; font: 500 12px var(--font); flex-basis: 96px; }
     .strip.add:hover { border-color: var(--tgt); color: var(--rack-ink); }
 

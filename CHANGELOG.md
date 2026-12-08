@@ -1,5 +1,9 @@
 # Codependent changelog
 
+## 0.2.0 beta
+
+- Fader strips are now a fixed width; long track names no longer stretch a column. The name tape truncates with an ellipsis, with the full name on hover.
+
 ## 0.1.0 beta
 
 First beta.
